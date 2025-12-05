@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regan's Fun Zone · Anon Feedback</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><span class="star">★</span> Regan's Fun Zone <span class="star">★</span></h1>
+      <p class="tagline">fun > professional (always)</p>
+    </div>
+  </header>
+
+  <script src="js/eyes.js"></script>
+
+  <main class="container grid">
+    <nav class="sidebar" aria-label="Primary">
+      <ul class="nav">
+        <li>
+              <a href="index.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">Home</span>
+              </a>
+            </li>
+<li>
+              <a href="about.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">About Me</span>
+              </a>
+            </li>
+<li>
+              <a href="hobbies.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">Hobbies</span>
+              </a>
+            </li>
+<li>
+              <a href="dollhouses.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">Dollhouses</span>
+              </a>
+            </li>
+<li>
+              <a href="rugmaking.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">Rug Making</span>
+              </a>
+            </li>
+<li>
+              <a href="gis.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">GIS Portfolio</span>
+              </a>
+            </li>
+<li>
+              <a href="resume.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">Resume</span>
+              </a>
+            </li>
+<li>
+              <a href="gallery.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">Gallery</span>
+              </a>
+            </li>
+<li>
+              <a href="contact.html" class="nav-link " aria-current="false">
+                <span class="dot"></span><span class="nav-text">Contact Me</span>
+              </a>
+            </li>
+<li>
+              <a href="feedback.html" class="nav-link active" aria-current="page">
+                <span class="dot"></span><span class="nav-text">Anon Feedback</span>
+              </a>
+            </li>
+      </ul>
+    </nav>
+
+    <section class="content">
+      <article class="card">
+        <h2>Anon Feedback</h2>
+        <p class='lead'>Anonymous feedback/suggestions! Be nice (or at least constructive).</p>
+<form class="form" id="feedback-form" novalidate>
+  <fieldset>
+    <legend>Anonymous Feedback</legend>
+    <label> Category
+      <select name="category" required>
+        <option value="">Select one</option>
+        <option>Website idea</option>
+        <option>Bug report</option>
+        <option>Nice words</option>
+        <option>Constructive roast</option>
+      </select>
+    </label>
+    <label> Your Feedback
+      <textarea name="feedback" required maxlength="600" placeholder="Drop your thoughts. I can take it."></textarea>
+      <small>Max 600 characters.</small>
+    </label>
+  </fieldset>
+  <button type="submit" class="btn">Send Anonymously</button>
+  <p class="form-msg" aria-live="polite"></p>
+</form>
+
+      </article>
+    </section>
+
+    <aside class="rightbar">
+      <div class="card">
+        <h3>Now Playing</h3>
+        <p class="placeholder">[Widget Placeholder: music, mood, or map of vibes]</p>
+      </div>
+      <div class="card">
+        <h3>Site Stats</h3>
+        <ul class="stats">
+          <li>Visitors: <span id="visits">0</span></li>
+          <li>Glitter level: Maximum</li>
+          <li>Cat interruptions: Unlimited</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Regan · <a href="#" class="ext">StoryMap</a> · <a href="#" class="ext">Dashboard</a> · <a href="#" class="ext">Resume PDF</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
